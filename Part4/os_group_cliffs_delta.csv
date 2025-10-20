@@ -1,0 +1,4 @@
+﻿group_i,group_j,cliffs_delta,magnitude,direction
+1,2,-0.04067796610169491,negligible,2 > 1
+1,3,0.01613818830589571,negligible,1 > 3
+2,3,0.052811004784688996,negligible,2 > 3

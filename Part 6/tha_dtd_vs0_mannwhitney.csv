@@ -1,0 +1,2 @@
+﻿comparison,n_treat,n_ctrl,U,p_raw,p_holm,cliffs_delta,magnitude,A,median_diff,median_diff_CI95%
+1 (THA/DTD) vs 0,44,655,13797.0,0.6366160279249019,0.6366160279249019,-0.042539902845246357,negligible,0.47873004857737683,-3.0,"[-27.50, 19.00]"

@@ -1,0 +1,4 @@
+﻿group_i,group_j,cliffs_delta,magnitude,direction
+0,THA,0.11720727516553515,negligible,0 > THA
+0,DTD,-0.05376232485729113,negligible,DTD > 0
+THA,DTD,-0.1756964246545295,small,DTD > THA
